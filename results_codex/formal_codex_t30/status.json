@@ -1,0 +1,18 @@
+{
+  "run_id": "formal_codex_t30",
+  "state": "done",
+  "returncode": 0,
+  "wall_sec": 2809.3,
+  "finished_at": "2026-12-03 11:16:49",
+  "trial_dir": "/content/runs/formal_codex_t30/out/sudoku-sketchpad-t30-seed42__cvWprz8",
+  "audit_summary": {
+    "reward": null,
+    "terminated_by": null,
+    "n_ops_delivered": null,
+    "n_ops_total": null,
+    "peak_tokens": null,
+    "flags": [
+      "24 op(s) delivered without the echo's output line READY_FOR_NEXT_OP before them (ops [1, 2, 3, 5, 6, 7, 8, 9]...): the readiness command may not have run"
+    ]
+  }
+}

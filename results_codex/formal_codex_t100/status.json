@@ -1,0 +1,19 @@
+{
+  "run_id": "formal_codex_t100",
+  "state": "done",
+  "returncode": 0,
+  "wall_sec": 21655.21,
+  "finished_at": "2026-12-03 17:25:38",
+  "trial_dir": "/content/runs/formal_codex_t100/out/sudoku-sketchpad-t100-seed42__b5bSYh7",
+  "audit_summary": {
+    "reward": null,
+    "terminated_by": null,
+    "n_ops_delivered": null,
+    "n_ops_total": null,
+    "peak_tokens": null,
+    "flags": [
+      "ops seen as user turns in snapshots = 88, delivered = 89",
+      "52 op(s) delivered without the echo's output line READY_FOR_NEXT_OP before them (ops [1, 2, 3, 4, 6, 7, 8, 10]...): the readiness command may not have run"
+    ]
+  }
+}

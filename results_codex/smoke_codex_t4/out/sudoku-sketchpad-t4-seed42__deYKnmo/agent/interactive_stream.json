@@ -1,0 +1,23 @@
+{
+  "n_ops_delivered": 1,
+  "n_ops_total": 4,
+  "terminated_by": null,
+  "n_refusals": 0,
+  "n_explains": 0,
+  "stream": {
+    "count": 4,
+    "sha256": "ac97f1ee4014a052ee05d2715974e7eade611a2edf3b1e015779cb8af5218fca",
+    "verified": true,
+    "path": "/app/stream/chunks.jsonl",
+    "removed": true
+  },
+  "log": [
+    {
+      "kind": "op",
+      "index": 0,
+      "via": "start",
+      "trigger": "<start>",
+      "turn": 0
+    }
+  ]
+}

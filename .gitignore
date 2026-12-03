@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+.ipynb_checkpoints/
+**/trial_bundle.tar.gz
+*.pid
+.live_*.jsonl

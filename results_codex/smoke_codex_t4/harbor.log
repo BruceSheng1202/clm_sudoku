@@ -1,0 +1,5 @@
+Starting trial: sudoku-sketchpad-t4-seed42__deYKnmo
+Task: sudoku-sketchpad-t4-seed42
+Agent: contextbench.harbor.agents:CodexStream
+Environment: modal
+Trials directory: /content/runs/smoke_codex_t4/out

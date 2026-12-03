@@ -100,14 +100,14 @@ from colab_cli.runtime import ColabRuntime
 from colab_cli.state import SessionState
 from colab_cli.utils import get_status_code
 
-WORKSPACE = Path(__file__).resolve().parents[1]
+WORKSPACE = Path("/Users/huanxinsheng/context_language_model")
 REMOTE_WORKER_LOCAL = WORKSPACE / "scripts" / "remote_worker.py"
 RESULTS_DIR = WORKSPACE / "results"
 STATUS_JSON = RESULTS_DIR / "pipeline_status.json"
 PIPELINE_LOG = RESULTS_DIR / "pipeline.log"
 SECRETS_CANDIDATES = [
     WORKSPACE / ".exp_env",
-    Path("/path/to/workspace_user/.gemini/antigravity/brain/076ee570-2f2e-4652-88ef-45d6f3cc63d4/scratch/.exp_env"),
+    Path("/Users/huanxinsheng/.gemini/antigravity/brain/076ee570-2f2e-4652-88ef-45d6f3cc63d4/scratch/.exp_env"),
 ]
 
 MODEL_ID = "Qwen/Qwen3.8-27B"
@@ -138,7 +138,7 @@ def log(msg: str) -> None:
 
 
 def find_local_gdrive_dir() -> Path | None:
-    for root in glob.glob("/path/to/workspace_user/Library/CloudStorage/GoogleDrive-*"):
+    for root in glob.glob("/Users/huanxinsheng/Library/CloudStorage/GoogleDrive-*"):
         rp = Path(root)
         for sub in ("My Drive", "我的云端硬盘"):
             cand = rp / sub

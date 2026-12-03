@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "tokens": 0,
+  "token_method": "tiktoken:o200k_base",
+  "n_messages": 0,
+  "kind": "turn",
+  "n_ops_delivered": 1,
+  "n_ops_total": 4,
+  "budget": 32768,
+  "reserve": 2048,
+  "messages": []
+}

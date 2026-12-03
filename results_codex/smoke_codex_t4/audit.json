@@ -1,0 +1,23 @@
+{
+  "not_run": [],
+  "after_summary": [],
+  "flags": [],
+  "first_seen": {},
+  "roles": {},
+  "user_ops": 0,
+  "order_bad": [],
+  "atif_ops": null,
+  "peak": 0,
+  "budget": 32768,
+  "reserve": 2048,
+  "n_frames": 5,
+  "op_log": [
+    {
+      "kind": "op",
+      "index": 0,
+      "via": "start",
+      "trigger": "<start>",
+      "turn": 0
+    }
+  ]
+}

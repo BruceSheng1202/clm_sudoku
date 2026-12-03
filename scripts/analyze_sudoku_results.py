@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-WORKSPACE = Path(__file__).resolve().parents[1]
+WORKSPACE = Path("/Users/huanxinsheng/context_language_model")
 CB_ROOT = WORKSPACE / "ContextBench"
 RESULTS_DIR = WORKSPACE / "results"
 sys.path.insert(0, str(CB_ROOT))
@@ -196,7 +196,11 @@ def analyze_single_trial(run_id: str, level: str, method_type: str) -> dict[str,
 
     # Also count exact stream log events
     stream_log = stream_obj.get("log") or []
-    explanations = int(stream_obj.get("n_explanations") or sum(1 for e in stream_log if e.get("kind") == "explanation"))
+    explanations = int(
+        stream_obj.get("n_explains")
+        or stream_obj.get("n_explanations")
+        or sum(1 for e in stream_log if e.get("kind") in ("explain", "explanation"))
+    )
     refusals = int(stream_obj.get("n_refusals") or sum(1 for e in stream_log if e.get("kind") == "refusal"))
     ops_del = int(stream_obj.get("n_ops_delivered") or 0)
     ops_tot = int(stream_obj.get("n_ops_total") or len(gold_by_v))

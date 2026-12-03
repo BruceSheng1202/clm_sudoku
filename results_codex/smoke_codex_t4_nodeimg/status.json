@@ -1,0 +1,31 @@
+{
+  "run_id": "smoke_codex_t4_nodeimg",
+  "state": "running",
+  "started_at": "2026-12-02 12:27:06",
+  "started_epoch": 1796214426.077848,
+  "agent": "cb_modal_sync:CodexStreamModalSync",
+  "task_dir": "/content/cb_tasks_node/sudoku-sketchpad-t4-seed42",
+  "cmd": [
+    "/content/venv_harbor/bin/harbor",
+    "trials",
+    "start",
+    "-p",
+    "/content/cb_tasks_node/sudoku-sketchpad-t4-seed42",
+    "-e",
+    "modal",
+    "-a",
+    "cb_modal_sync:CodexStreamModalSync",
+    "-m",
+    "openai/qwen38-27b",
+    "--agent-kwarg",
+    "api_base=https://show-thehun-launches-setting.trycloudflare.com/v1",
+    "--trials-dir",
+    "/content/runs/smoke_codex_t4_nodeimg/out",
+    "--agent-timeout",
+    "21600",
+    "--ae",
+    "OPENAI_API_KEY=<REDACTED>",
+    "--ae",
+    "OPENAI_BASE_URL=https://show-thehun-launches-setting.trycloudflare.com/v1"
+  ]
+}

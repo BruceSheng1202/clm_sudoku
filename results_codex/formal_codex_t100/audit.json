@@ -1,0 +1,1262 @@
+{
+  "not_run": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    22,
+    23,
+    24,
+    26,
+    27,
+    29,
+    30,
+    32,
+    33,
+    34,
+    36,
+    38,
+    40,
+    42,
+    43,
+    44,
+    46,
+    48,
+    50,
+    51,
+    53,
+    55,
+    58,
+    59,
+    61,
+    63,
+    64,
+    67,
+    68,
+    70,
+    72,
+    74,
+    75,
+    77,
+    78,
+    84,
+    85
+  ],
+  "after_summary": [
+    5,
+    9,
+    12,
+    15,
+    18,
+    21,
+    25,
+    28,
+    31,
+    35,
+    37,
+    39,
+    41,
+    45,
+    47,
+    49,
+    52,
+    54,
+    56,
+    57,
+    60,
+    62,
+    65,
+    66,
+    69,
+    71,
+    73,
+    76,
+    79,
+    80,
+    81,
+    82,
+    83,
+    86,
+    87
+  ],
+  "flags": [
+    "ops seen as user turns in snapshots = 88, delivered = 89",
+    "52 op(s) delivered without the echo's output line READY_FOR_NEXT_OP before them (ops [1, 2, 3, 4, 6, 7, 8, 10]...): the readiness command may not have run"
+  ],
+  "first_seen": {
+    "99": [
+      "turn-0000.json",
+      "user",
+      0,
+      1
+    ],
+    "98": [
+      "turn-0001.json",
+      "user",
+      1,
+      8
+    ],
+    "97": [
+      "turn-0002.json",
+      "user",
+      2,
+      15
+    ],
+    "96": [
+      "turn-0003.json",
+      "user",
+      3,
+      22
+    ],
+    "95": [
+      "turn-0004.json",
+      "user",
+      4,
+      29
+    ],
+    "94": [
+      "turn-0005.json",
+      "user",
+      5,
+      7
+    ],
+    "93": [
+      "turn-0006.json",
+      "user",
+      6,
+      14
+    ],
+    "92": [
+      "turn-0007.json",
+      "user",
+      7,
+      23
+    ],
+    "91": [
+      "turn-0008.json",
+      "user",
+      8,
+      30
+    ],
+    "90": [
+      "turn-0009.json",
+      "user",
+      9,
+      10
+    ],
+    "89": [
+      "turn-0010.json",
+      "user",
+      10,
+      18
+    ],
+    "88": [
+      "turn-0011.json",
+      "user",
+      11,
+      25
+    ],
+    "87": [
+      "turn-0012.json",
+      "user",
+      12,
+      14
+    ],
+    "86": [
+      "turn-0013.json",
+      "user",
+      13,
+      21
+    ],
+    "85": [
+      "turn-0014.json",
+      "user",
+      14,
+      28
+    ],
+    "84": [
+      "turn-0015.json",
+      "user",
+      15,
+      16
+    ],
+    "83": [
+      "turn-0016.json",
+      "user",
+      16,
+      27
+    ],
+    "82": [
+      "turn-0017.json",
+      "user",
+      17,
+      33
+    ],
+    "81": [
+      "turn-0018.json",
+      "user",
+      18,
+      19
+    ],
+    "80": [
+      "turn-0019.json",
+      "user",
+      19,
+      27
+    ],
+    "79": [
+      "turn-0020.json",
+      "user",
+      20,
+      34
+    ],
+    "78": [
+      "turn-0021.json",
+      "user",
+      21,
+      23
+    ],
+    "77": [
+      "turn-0022.json",
+      "user",
+      22,
+      29
+    ],
+    "76": [
+      "turn-0023.json",
+      "user",
+      23,
+      35
+    ],
+    "75": [
+      "turn-0024.json",
+      "user",
+      24,
+      41
+    ],
+    "74": [
+      "turn-0025.json",
+      "user",
+      25,
+      26
+    ],
+    "73": [
+      "turn-0026.json",
+      "user",
+      26,
+      34
+    ],
+    "72": [
+      "turn-0027.json",
+      "user",
+      27,
+      41
+    ],
+    "71": [
+      "turn-0028.json",
+      "user",
+      28,
+      30
+    ],
+    "70": [
+      "turn-0029.json",
+      "user",
+      29,
+      36
+    ],
+    "69": [
+      "turn-0030.json",
+      "user",
+      30,
+      42
+    ],
+    "68": [
+      "turn-0031.json",
+      "user",
+      31,
+      32
+    ],
+    "67": [
+      "turn-0032.json",
+      "user",
+      32,
+      36
+    ],
+    "66": [
+      "turn-0033.json",
+      "user",
+      33,
+      43
+    ],
+    "65": [
+      "turn-0034.json",
+      "user",
+      34,
+      50
+    ],
+    "64": [
+      "turn-0035.json",
+      "user",
+      35,
+      36
+    ],
+    "63": [
+      "turn-0036.json",
+      "user",
+      36,
+      44
+    ],
+    "62": [
+      "turn-0037.json",
+      "user",
+      37,
+      38
+    ],
+    "61": [
+      "turn-0038.json",
+      "user",
+      38,
+      46
+    ],
+    "60": [
+      "turn-0039.json",
+      "user",
+      39,
+      40
+    ],
+    "59": [
+      "turn-0040.json",
+      "user",
+      40,
+      48
+    ],
+    "58": [
+      "turn-0041.json",
+      "user",
+      41,
+      43
+    ],
+    "57": [
+      "turn-0042.json",
+      "user",
+      42,
+      49
+    ],
+    "56": [
+      "turn-0043.json",
+      "user",
+      43,
+      55
+    ],
+    "55": [
+      "turn-0044.json",
+      "user",
+      44,
+      61
+    ],
+    "54": [
+      "turn-0045.json",
+      "user",
+      45,
+      47
+    ],
+    "53": [
+      "turn-0046.json",
+      "user",
+      46,
+      54
+    ],
+    "52": [
+      "turn-0047.json",
+      "user",
+      47,
+      48
+    ],
+    "51": [
+      "turn-0048.json",
+      "user",
+      48,
+      56
+    ],
+    "50": [
+      "turn-0049.json",
+      "user",
+      49,
+      51
+    ],
+    "49": [
+      "turn-0050.json",
+      "user",
+      50,
+      58
+    ],
+    "48": [
+      "turn-0051.json",
+      "user",
+      51,
+      65
+    ],
+    "47": [
+      "turn-0052.json",
+      "user",
+      52,
+      54
+    ],
+    "46": [
+      "turn-0053.json",
+      "user",
+      53,
+      61
+    ],
+    "45": [
+      "turn-0054.json",
+      "user",
+      54,
+      55
+    ],
+    "44": [
+      "turn-0055.json",
+      "user",
+      55,
+      63
+    ],
+    "43": [
+      "turn-0056.json",
+      "user",
+      56,
+      57
+    ],
+    "42": [
+      "turn-0057.json",
+      "user",
+      57,
+      59
+    ],
+    "41": [
+      "turn-0058.json",
+      "user",
+      58,
+      66
+    ],
+    "40": [
+      "turn-0059.json",
+      "user",
+      59,
+      73
+    ],
+    "39": [
+      "turn-0060.json",
+      "user",
+      60,
+      61
+    ],
+    "38": [
+      "turn-0061.json",
+      "user",
+      61,
+      69
+    ],
+    "37": [
+      "turn-0062.json",
+      "user",
+      62,
+      64
+    ],
+    "36": [
+      "turn-0063.json",
+      "user",
+      63,
+      70
+    ],
+    "35": [
+      "turn-0064.json",
+      "user",
+      64,
+      76
+    ],
+    "34": [
+      "turn-0065.json",
+      "user",
+      65,
+      66
+    ],
+    "33": [
+      "turn-0066.json",
+      "user",
+      66,
+      67
+    ],
+    "32": [
+      "turn-0067.json",
+      "user",
+      67,
+      74
+    ],
+    "31": [
+      "turn-0068.json",
+      "user",
+      68,
+      80
+    ],
+    "30": [
+      "turn-0069.json",
+      "user",
+      69,
+      70
+    ],
+    "29": [
+      "turn-0070.json",
+      "user",
+      70,
+      78
+    ],
+    "28": [
+      "turn-0071.json",
+      "user",
+      71,
+      72
+    ],
+    "27": [
+      "turn-0072.json",
+      "user",
+      72,
+      80
+    ],
+    "26": [
+      "turn-0073.json",
+      "user",
+      73,
+      75
+    ],
+    "25": [
+      "turn-0074.json",
+      "user",
+      74,
+      82
+    ],
+    "24": [
+      "turn-0075.json",
+      "user",
+      75,
+      89
+    ],
+    "23": [
+      "turn-0076.json",
+      "user",
+      76,
+      78
+    ],
+    "22": [
+      "turn-0077.json",
+      "user",
+      77,
+      85
+    ],
+    "21": [
+      "turn-0078.json",
+      "user",
+      78,
+      92
+    ],
+    "20": [
+      "turn-0079.json",
+      "user",
+      79,
+      80
+    ],
+    "19": [
+      "turn-0080.json",
+      "user",
+      80,
+      81
+    ],
+    "18": [
+      "turn-0081.json",
+      "user",
+      81,
+      82
+    ],
+    "17": [
+      "turn-0082.json",
+      "user",
+      82,
+      83
+    ],
+    "16": [
+      "turn-0083.json",
+      "user",
+      83,
+      85
+    ],
+    "15": [
+      "turn-0084.json",
+      "user",
+      84,
+      92
+    ],
+    "14": [
+      "turn-0085.json",
+      "user",
+      85,
+      99
+    ],
+    "13": [
+      "turn-0086.json",
+      "user",
+      86,
+      88
+    ],
+    "12": [
+      "turn-0087.json",
+      "user",
+      87,
+      88
+    ]
+  },
+  "roles": {
+    "user": 88
+  },
+  "user_ops": 88,
+  "order_bad": [],
+  "atif_ops": null,
+  "peak": 27035,
+  "budget": 32768,
+  "reserve": 2048,
+  "n_frames": 88,
+  "op_log": [
+    {
+      "kind": "op",
+      "index": 0,
+      "via": "start",
+      "trigger": "<start>",
+      "turn": 0
+    },
+    {
+      "kind": "op",
+      "index": 1,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 1\\n(1,1,9) (1,2,8) (1,3,.) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,.) (1,9,.) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 1
+    },
+    {
+      "kind": "op",
+      "index": 2,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 2\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,.) (1,9,.) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 2
+    },
+    {
+      "kind": "op",
+      "index": 3,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 3\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,.) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 3
+    },
+    {
+      "kind": "op",
+      "index": 4,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 4\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 4
+    },
+    {
+      "kind": "op",
+      "index": 5,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 5\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 5
+    },
+    {
+      "kind": "op",
+      "index": 6,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 6\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 6
+    },
+    {
+      "kind": "op",
+      "index": 7,
+      "via": "ready",
+      "trigger": "echo READY_FOR_NEXT_OP",
+      "turn": 7
+    },
+    {
+      "kind": "op",
+      "index": 8,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 8\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 8
+    },
+    {
+      "kind": "op",
+      "index": 9,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 9\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,10 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 9
+    },
+    {
+      "kind": "op",
+      "index": 10,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 10\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 10
+    },
+    {
+      "kind": "op",
+      "index": 11,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 11\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 11
+    },
+    {
+      "kind": "op",
+      "index": 12,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 12\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 12
+    },
+    {
+      "kind": "op",
+      "index": 13,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 13\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 13
+    },
+    {
+      "kind": "op",
+      "index": 14,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 14\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 14
+    },
+    {
+      "kind": "op",
+      "index": 15,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 15\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 15
+    },
+    {
+      "kind": "op",
+      "index": 16,
+      "via": "ready",
+      "trigger": "echo READY_FOR_NEXT_OP",
+      "turn": 16
+    },
+    {
+      "kind": "op",
+      "index": 17,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 17\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 17
+    },
+    {
+      "kind": "op",
+      "index": 18,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 18\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 18
+    },
+    {
+      "kind": "op",
+      "index": 19,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 19\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 19
+    },
+    {
+      "kind": "op",
+      "index": 20,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 20\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 20
+    },
+    {
+      "kind": "op",
+      "index": 21,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 21\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 21
+    },
+    {
+      "kind": "op",
+      "index": 22,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 22\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 22
+    },
+    {
+      "kind": "op",
+      "index": 23,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 23\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 23
+    },
+    {
+      "kind": "op",
+      "index": 24,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 24\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 24
+    },
+    {
+      "kind": "op",
+      "index": 25,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 25\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 25
+    },
+    {
+      "kind": "op",
+      "index": 26,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 26\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 26
+    },
+    {
+      "kind": "op",
+      "index": 27,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 27\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 27
+    },
+    {
+      "kind": "op",
+      "index": 28,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 28\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 28
+    },
+    {
+      "kind": "op",
+      "index": 29,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 29\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 29
+    },
+    {
+      "kind": "op",
+      "index": 30,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 30\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 30
+    },
+    {
+      "kind": "op",
+      "index": 31,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 31\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 31
+    },
+    {
+      "kind": "op",
+      "index": 32,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 32\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 32
+    },
+    {
+      "kind": "op",
+      "index": 33,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 33\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 33
+    },
+    {
+      "kind": "op",
+      "index": 34,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 34\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 34
+    },
+    {
+      "kind": "op",
+      "index": 35,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 35\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 35
+    },
+    {
+      "kind": "op",
+      "index": 36,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 36\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 36
+    },
+    {
+      "kind": "op",
+      "index": 37,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 37\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 37
+    },
+    {
+      "kind": "op",
+      "index": 38,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 38\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 38
+    },
+    {
+      "kind": "op",
+      "index": 39,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 39\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 39
+    },
+    {
+      "kind": "op",
+      "index": 40,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 40\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 40
+    },
+    {
+      "kind": "op",
+      "index": 41,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 41\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 41
+    },
+    {
+      "kind": "op",
+      "index": 42,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 42\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 42
+    },
+    {
+      "kind": "op",
+      "index": 43,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 43\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 43
+    },
+    {
+      "kind": "op",
+      "index": 44,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 44\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 44
+    },
+    {
+      "kind": "op",
+      "index": 45,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 45\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 45
+    },
+    {
+      "kind": "op",
+      "index": 46,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 46\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 46
+    },
+    {
+      "kind": "op",
+      "index": 47,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 47\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 47
+    },
+    {
+      "kind": "op",
+      "index": 48,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 48\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 48
+    },
+    {
+      "kind": "op",
+      "index": 49,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 49\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 49
+    },
+    {
+      "kind": "op",
+      "index": 50,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 50\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 50
+    },
+    {
+      "kind": "op",
+      "index": 51,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 51\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 51
+    },
+    {
+      "kind": "op",
+      "index": 52,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 52\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 52
+    },
+    {
+      "kind": "op",
+      "index": 53,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 53\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 53
+    },
+    {
+      "kind": "op",
+      "index": 54,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 54\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 54
+    },
+    {
+      "kind": "op",
+      "index": 55,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 55\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 55
+    },
+    {
+      "kind": "op",
+      "index": 56,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 56\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 56
+    },
+    {
+      "kind": "op",
+      "index": 57,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 57\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 57
+    },
+    {
+      "kind": "op",
+      "index": 58,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 58\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 58
+    },
+    {
+      "kind": "op",
+      "index": 59,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 59\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 59
+    },
+    {
+      "kind": "op",
+      "index": 60,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 60\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 60
+    },
+    {
+      "kind": "op",
+      "index": 61,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 61\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 61
+    },
+    {
+      "kind": "op",
+      "index": 62,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 62\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 62
+    },
+    {
+      "kind": "op",
+      "index": 63,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 63\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 63
+    },
+    {
+      "kind": "op",
+      "index": 64,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 64\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 64
+    },
+    {
+      "kind": "op",
+      "index": 65,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 65\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 65
+    },
+    {
+      "kind": "op",
+      "index": 66,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 66\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 66
+    },
+    {
+      "kind": "op",
+      "index": 67,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 67\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 67
+    },
+    {
+      "kind": "op",
+      "index": 68,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 68\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 68
+    },
+    {
+      "kind": "op",
+      "index": 69,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 69\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 69
+    },
+    {
+      "kind": "op",
+      "index": 70,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 70\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 70
+    },
+    {
+      "kind": "op",
+      "index": 71,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 71\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 71
+    },
+    {
+      "kind": "op",
+      "index": 72,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 72\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 72
+    },
+    {
+      "kind": "op",
+      "index": 73,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 73\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 73
+    },
+    {
+      "kind": "op",
+      "index": 74,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 74\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 74
+    },
+    {
+      "kind": "op",
+      "index": 75,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 75\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 75
+    },
+    {
+      "kind": "op",
+      "index": 76,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 76\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 76
+    },
+    {
+      "kind": "op",
+      "index": 77,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 77\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 77
+    },
+    {
+      "kind": "op",
+      "index": 78,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 78\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 78
+    },
+    {
+      "kind": "op",
+      "index": 79,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 79\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 79
+    },
+    {
+      "kind": "op",
+      "index": 80,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 80\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 80
+    },
+    {
+      "kind": "op",
+      "index": 81,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 81\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 81
+    },
+    {
+      "kind": "op",
+      "index": 82,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 82\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 82
+    },
+    {
+      "kind": "op",
+      "index": 83,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 83\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 83
+    },
+    {
+      "kind": "op",
+      "index": 84,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 84\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 84
+    },
+    {
+      "kind": "op",
+      "index": 85,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 85\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 85
+    },
+    {
+      "kind": "op",
+      "index": 86,
+      "via": "ready",
+      "trigger": "printf '<<<SKETCHPAD BEGIN>>>\\nVERSION: 86\\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1,1 [...] 5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\\n<<<SKETCHPAD END>>>\\n'; echo READY_FOR_NEXT_OP",
+      "turn": 86
+    },
+    {
+      "kind": "op",
+      "index": 87,
+      "via": "ready",
+      "trigger": "cat <<'EOF'\n<<<SKETCHPAD BEGIN>>>\nVERSION: 87\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1 [...] ,5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\n<<<SKETCHPAD END>>>\nEOF\necho READY_FOR_NEXT_OP",
+      "turn": 87
+    },
+    {
+      "kind": "op",
+      "index": 88,
+      "via": "ready",
+      "trigger": "cat <<'EOF'\n<<<SKETCHPAD BEGIN>>>\nVERSION: 88\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,B) (1 [...] ,5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\n<<<SKETCHPAD END>>>\nEOF\necho READY_FOR_NEXT_OP",
+      "turn": 88
+    }
+  ]
+}

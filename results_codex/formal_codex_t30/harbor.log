@@ -1,0 +1,17 @@
+Starting trial: sudoku-sketchpad-t30-seed42__cvWprz8
+Task: sudoku-sketchpad-t30-seed42
+Agent: cb_modal_sync:CodexStreamModalSync
+Environment: modal
+Trials directory: /content/runs/formal_codex_t30/out
+
+Trial completed!
+Trial name: sudoku-sketchpad-t30-seed42__cvWprz8
+Task: sudoku-sketchpad-t30-seed42
+Started: 2026-12-03 10:30:05.647475+00:00
+Finished: 2026-12-03 11:16:47.892616+00:00
+Rewards: {'reward': 1.0, 'reward_versioned': 1.0, 'reward_content': 1.0, 
+'reward_cell': 1.0, 'reward_final_em': 1.0, 'reward_final_cell': 1.0, 'matched':
+30.0, 'total': 30.0, 'n_snapshots': 30.0, 'grader_valid': 1.0, 
+'agent_peak_tokens': 26180.0, 'agent_mean_tokens': 20304.3, 'graded_from_code': 
+3, 'terminated_by_code': 1, 'n_ops_delivered': 30, 'n_ops_total': 30, 
+'n_refusals': 0}

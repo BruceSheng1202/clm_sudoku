@@ -1,0 +1,59 @@
+Traceback (most recent call last):
+  File "/content/venv_harbor/lib/python3.12/site-packages/synchronicity/synchronizer.py", line 613, in _run_function_async
+    value = await asyncio.shield(a_fut)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/content/ContextBench/contextbench/harbor/wrap.py", line 427, in run
+    events = await self._turn(environment, prompt, n)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/cb_ext/cb_modal_sync.py", line 34, in _turn
+    await environment.exec(cmd, env=self._env(), timeout_sec=self.cb_turn_timeout)
+  File "/content/venv_harbor/lib/python3.12/site-packages/harbor/environments/modal.py", line 1375, in exec
+    return await self._strategy.exec(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/venv_harbor/lib/python3.12/site-packages/harbor/environments/modal.py", line 304, in exec
+    return await self._env._sdk_exec(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/venv_harbor/lib/python3.12/site-packages/harbor/environments/modal.py", line 1204, in _sdk_exec
+    stdout = await process.stdout.read.aio()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/venv_harbor/lib/python3.12/site-packages/synchronicity/async_wrap.py", line 30, in wrapper
+    return await user_wrapper(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/venv_harbor/lib/python3.12/site-packages/synchronicity/async_wrap.py", line 30, in wrapper
+    return await user_wrapper(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/venv_harbor/lib/python3.12/site-packages/synchronicity/async_wrap.py", line 30, in wrapper
+    return await user_wrapper(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/venv_harbor/lib/python3.12/site-packages/synchronicity/synchronizer.py", line 628, in _run_function_async
+    await a_fut  # wait for cancellation logic to complete - this *normally* raises CancelledError
+    ^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/content/venv_harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 434, in _run_agent_phase
+    await asyncio.wait_for(
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+  File "/usr/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/content/venv_harbor/lib/python3.12/site-packages/harbor/trial/single_step.py", line 71, in _run_agent
+    await self._run_agent_phase(
+  File "/content/venv_harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 443, in _run_agent_phase
+    raise AgentTimeoutError(
+harbor.trial.errors.AgentTimeoutError: Agent execution timed out after 21600.0 seconds

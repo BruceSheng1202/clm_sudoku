@@ -1,0 +1,58 @@
+{
+  "run_id": "formal_codex_t30",
+  "state": "done",
+  "returncode": 0,
+  "wall_sec": 2809.3,
+  "finished_at": "2026-12-03 11:16:49",
+  "trial_dir": "/content/runs/formal_codex_t30/out/sudoku-sketchpad-t30-seed42__cvWprz8",
+  "audit_summary": {
+    "reward": null,
+    "terminated_by": null,
+    "n_ops_delivered": null,
+    "n_ops_total": null,
+    "peak_tokens": null,
+    "flags": [
+      "24 op(s) delivered without the echo's output line READY_FOR_NEXT_OP before them (ops [1, 2, 3, 5, 6, 7, 8, 9]...): the readiness command may not have run"
+    ]
+  },
+  "bundle_path": "/content/runs/formal_codex_t30/trial_bundle.tar.gz",
+  "bundle_size_bytes": 626762,
+  "live": {
+    "trial_dir": "/content/runs/formal_codex_t30/out/sudoku-sketchpad-t30-seed42__cvWprz8",
+    "n_snapshots": 30,
+    "moves_seen": 30,
+    "max_move_version": 30,
+    "peak_tokens": 26180,
+    "latest_tokens": 21469,
+    "clm_edit_notes": 0,
+    "codex_compacted_records": 5,
+    "codex_handoff_messages": 26,
+    "verifier_reward": {
+      "reward": 1.0,
+      "reward_versioned": 1.0,
+      "reward_content": 1.0,
+      "reward_cell": 1.0,
+      "reward_final_em": 1.0,
+      "reward_final_cell": 1.0,
+      "matched": 30.0,
+      "total": 30.0,
+      "n_snapshots": 30.0,
+      "grader_valid": 1.0,
+      "agent_peak_tokens": 26180.0,
+      "agent_mean_tokens": 20304.3,
+      "graded_from_code": 3,
+      "terminated_by_code": 1,
+      "n_ops_delivered": 30,
+      "n_ops_total": 30,
+      "n_refusals": 0
+    },
+    "interactive_stream": {
+      "terminated_by": "stream_exhausted",
+      "n_ops_delivered": 30,
+      "n_ops_total": 30
+    }
+  },
+  "harbor_log_tail": "Starting trial: sudoku-sketchpad-t30-seed42__cvWprz8\nTask: sudoku-sketchpad-t30-seed42\nAgent: cb_modal_sync:CodexStreamModalSync\nEnvironment: modal\nTrials directory: /content/runs/formal_codex_t30/out\n\nTrial completed!\nTrial name: sudoku-sketchpad-t30-seed42__cvWprz8\nTask: sudoku-sketchpad-t30-seed42\nStarted: 2026-12-03 10:30:05.647475+00:00\nFinished: 2026-12-03 11:16:47.892616+00:00\nRewards: {'reward': 1.0, 'reward_versioned': 1.0, 'reward_content': 1.0, \n'reward_cell': 1.0, 'reward_final_em': 1.0, 'reward_final_cell': 1.0, 'matched':\n30.0, 'total': 30.0, 'n_snapshots': 30.0, 'grader_valid': 1.0, \n'agent_peak_tokens': 26180.0, 'agent_mean_tokens': 20304.3, 'graded_from_code': \n3, 'terminated_by_code': 1, 'n_ops_delivered': 30, 'n_ops_total': 30, \n'n_refusals': 0}",
+  "vllm_alive": true,
+  "tunnel_alive": true
+}

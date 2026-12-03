@@ -1,0 +1,931 @@
+{
+  "clm_t4": {
+    "run_id": "smoke_clm_t4",
+    "level": "t4",
+    "method": "clm",
+    "reward": 1.0,
+    "reward_versioned": 1.0,
+    "reward_cell": 1.0,
+    "reward_final_em": 1.0,
+    "terminated_by": "stream_exhausted",
+    "ops_delivered": 4,
+    "ops_total": 4,
+    "total_steps": 4,
+    "n_edits_or_compactions": 2,
+    "peak_context_tokens": 11700,
+    "wall_sec": 207.09,
+    "first_wrong_version": null,
+    "compaction_boundaries": [],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 0,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "stream_exhausted"
+    },
+    "missed_versions_sample": []
+  },
+  "codex_t4": {
+    "run_id": "smoke_codex_t4_nodeimg",
+    "level": "t4",
+    "method": "codex",
+    "reward": 1.0,
+    "reward_versioned": 1.0,
+    "reward_cell": 1.0,
+    "reward_final_em": 1.0,
+    "terminated_by": "stream_exhausted",
+    "ops_delivered": 4,
+    "ops_total": 4,
+    "total_steps": 4,
+    "n_edits_or_compactions": 0,
+    "peak_context_tokens": 22814,
+    "wall_sec": 413.54,
+    "first_wrong_version": null,
+    "compaction_boundaries": [],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 0,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "stream_exhausted"
+    },
+    "missed_versions_sample": []
+  },
+  "clm_t30": {
+    "run_id": "formal_clm_t30",
+    "level": "t30",
+    "method": "clm",
+    "reward": 1.0,
+    "reward_versioned": 1.0,
+    "reward_cell": 1.0,
+    "reward_final_em": 1.0,
+    "terminated_by": "stream_exhausted",
+    "ops_delivered": 30,
+    "ops_total": 30,
+    "total_steps": 30,
+    "n_edits_or_compactions": 28,
+    "peak_context_tokens": 12077,
+    "wall_sec": 646.63,
+    "first_wrong_version": null,
+    "compaction_boundaries": [],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 0,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "stream_exhausted"
+    },
+    "missed_versions_sample": []
+  },
+  "clm_t60": {
+    "run_id": "formal_clm_t60",
+    "level": "t60",
+    "method": "clm",
+    "reward": 1.0,
+    "reward_versioned": 1.0,
+    "reward_cell": 1.0,
+    "reward_final_em": 1.0,
+    "terminated_by": "stream_exhausted",
+    "ops_delivered": 60,
+    "ops_total": 60,
+    "total_steps": 61,
+    "n_edits_or_compactions": 58,
+    "peak_context_tokens": 16936,
+    "wall_sec": 1340.69,
+    "first_wrong_version": null,
+    "compaction_boundaries": [],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 0,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "stream_exhausted"
+    },
+    "missed_versions_sample": []
+  },
+  "clm_t100": {
+    "run_id": "formal_clm_t100",
+    "level": "t100",
+    "method": "clm",
+    "reward": 1.0,
+    "reward_versioned": 1.0,
+    "reward_cell": 1.0,
+    "reward_final_em": 1.0,
+    "terminated_by": "stream_exhausted",
+    "ops_delivered": 100,
+    "ops_total": 100,
+    "total_steps": 100,
+    "n_edits_or_compactions": 98,
+    "peak_context_tokens": 9881,
+    "wall_sec": 1540.26,
+    "first_wrong_version": null,
+    "compaction_boundaries": [],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 0,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "stream_exhausted"
+    },
+    "missed_versions_sample": []
+  },
+  "codex_t30": {
+    "run_id": "formal_codex_t30",
+    "level": "t30",
+    "method": "codex",
+    "reward": 1.0,
+    "reward_versioned": 1.0,
+    "reward_cell": 1.0,
+    "reward_final_em": 1.0,
+    "terminated_by": "stream_exhausted",
+    "ops_delivered": 30,
+    "ops_total": 30,
+    "total_steps": 30,
+    "n_edits_or_compactions": 5,
+    "peak_context_tokens": 26180,
+    "wall_sec": 2809.3,
+    "first_wrong_version": null,
+    "compaction_boundaries": [
+      {
+        "snapshot": "turn-0004.json",
+        "frame_idx": 4,
+        "tokens_before": 24833,
+        "tokens_after": 15077,
+        "pre_compaction_version": 4,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 5,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0011.json",
+        "frame_idx": 11,
+        "tokens_before": 26105,
+        "tokens_after": 12492,
+        "pre_compaction_version": 11,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 12,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0019.json",
+        "frame_idx": 19,
+        "tokens_before": 25370,
+        "tokens_after": 24345,
+        "pre_compaction_version": 19,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 20,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0021.json",
+        "frame_idx": 21,
+        "tokens_before": 26180,
+        "tokens_after": 16370,
+        "pre_compaction_version": 21,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 22,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0027.json",
+        "frame_idx": 27,
+        "tokens_before": 25569,
+        "tokens_after": 17707,
+        "pre_compaction_version": 27,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 28,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      }
+    ],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 0,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "stream_exhausted"
+    },
+    "missed_versions_sample": []
+  },
+  "codex_t60": {
+    "run_id": "formal_codex_t60",
+    "level": "t60",
+    "method": "codex",
+    "reward": 1.0,
+    "reward_versioned": 1.0,
+    "reward_cell": 1.0,
+    "reward_final_em": 1.0,
+    "terminated_by": "stream_exhausted",
+    "ops_delivered": 60,
+    "ops_total": 60,
+    "total_steps": 63,
+    "n_edits_or_compactions": 25,
+    "peak_context_tokens": 27116,
+    "wall_sec": 16233.95,
+    "first_wrong_version": null,
+    "compaction_boundaries": [
+      {
+        "snapshot": "turn-0005.json",
+        "frame_idx": 5,
+        "tokens_before": 23311,
+        "tokens_after": 19916,
+        "pre_compaction_version": 4,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 5,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0008.json",
+        "frame_idx": 8,
+        "tokens_before": 27093,
+        "tokens_after": 16023,
+        "pre_compaction_version": 7,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 8,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0012.json",
+        "frame_idx": 12,
+        "tokens_before": 26877,
+        "tokens_after": 17691,
+        "pre_compaction_version": 11,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 12,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0015.json",
+        "frame_idx": 15,
+        "tokens_before": 24905,
+        "tokens_after": 16626,
+        "pre_compaction_version": 14,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 15,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0019.json",
+        "frame_idx": 19,
+        "tokens_before": 27116,
+        "tokens_after": 14265,
+        "pre_compaction_version": 18,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 19,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0023.json",
+        "frame_idx": 23,
+        "tokens_before": 24876,
+        "tokens_after": 17788,
+        "pre_compaction_version": 22,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 23,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0026.json",
+        "frame_idx": 26,
+        "tokens_before": 24778,
+        "tokens_after": 22348,
+        "pre_compaction_version": 25,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 26,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0028.json",
+        "frame_idx": 28,
+        "tokens_before": 25828,
+        "tokens_after": 21306,
+        "pre_compaction_version": 27,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 28,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0030.json",
+        "frame_idx": 30,
+        "tokens_before": 24797,
+        "tokens_after": 23849,
+        "pre_compaction_version": 29,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 30,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0031.json",
+        "frame_idx": 31,
+        "tokens_before": 23849,
+        "tokens_after": 17440,
+        "pre_compaction_version": 30,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 31,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0034.json",
+        "frame_idx": 34,
+        "tokens_before": 24382,
+        "tokens_after": 20202,
+        "pre_compaction_version": 33,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 34,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0036.json",
+        "frame_idx": 36,
+        "tokens_before": 23688,
+        "tokens_after": 23049,
+        "pre_compaction_version": 35,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 36,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0038.json",
+        "frame_idx": 38,
+        "tokens_before": 26568,
+        "tokens_after": 21812,
+        "pre_compaction_version": 37,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 38,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0040.json",
+        "frame_idx": 40,
+        "tokens_before": 25326,
+        "tokens_after": 20388,
+        "pre_compaction_version": 39,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 40,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0043.json",
+        "frame_idx": 43,
+        "tokens_before": 26827,
+        "tokens_after": 23443,
+        "pre_compaction_version": 42,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 42,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0045.json",
+        "frame_idx": 45,
+        "tokens_before": 23938,
+        "tokens_after": 12985,
+        "pre_compaction_version": 42,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 43,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0049.json",
+        "frame_idx": 49,
+        "tokens_before": 23773,
+        "tokens_after": 20160,
+        "pre_compaction_version": 46,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 47,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0051.json",
+        "frame_idx": 51,
+        "tokens_before": 23712,
+        "tokens_after": 17558,
+        "pre_compaction_version": 48,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 49,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0054.json",
+        "frame_idx": 54,
+        "tokens_before": 24874,
+        "tokens_after": 20625,
+        "pre_compaction_version": 51,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 52,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0056.json",
+        "frame_idx": 56,
+        "tokens_before": 24300,
+        "tokens_after": 20994,
+        "pre_compaction_version": 53,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 54,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0058.json",
+        "frame_idx": 58,
+        "tokens_before": 24675,
+        "tokens_after": 21609,
+        "pre_compaction_version": 55,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 56,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0060.json",
+        "frame_idx": 60,
+        "tokens_before": 25333,
+        "tokens_after": 20154,
+        "pre_compaction_version": 57,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 58,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0062.json",
+        "frame_idx": 62,
+        "tokens_before": 23790,
+        "tokens_after": 15963,
+        "pre_compaction_version": 59,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 60,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      }
+    ],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 0,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "stream_exhausted"
+    },
+    "missed_versions_sample": []
+  },
+  "codex_t100": {
+    "run_id": "formal_codex_t100",
+    "level": "t100",
+    "method": "codex",
+    "reward": 0.88,
+    "reward_versioned": 0.88,
+    "reward_cell": 0.88,
+    "reward_final_em": 0.0,
+    "terminated_by": "timeout",
+    "ops_delivered": 89,
+    "ops_total": 100,
+    "total_steps": 88,
+    "n_edits_or_compactions": 36,
+    "peak_context_tokens": 27035,
+    "wall_sec": 21655.21,
+    "first_wrong_version": 89,
+    "compaction_boundaries": [
+      {
+        "snapshot": "turn-0005.json",
+        "frame_idx": 5,
+        "tokens_before": 26226,
+        "tokens_after": 12919,
+        "pre_compaction_version": 5,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 6,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0009.json",
+        "frame_idx": 9,
+        "tokens_before": 24043,
+        "tokens_after": 18681,
+        "pre_compaction_version": 9,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 10,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0012.json",
+        "frame_idx": 12,
+        "tokens_before": 26108,
+        "tokens_after": 17388,
+        "pre_compaction_version": 12,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 13,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0015.json",
+        "frame_idx": 15,
+        "tokens_before": 24385,
+        "tokens_after": 17403,
+        "pre_compaction_version": 15,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 16,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0018.json",
+        "frame_idx": 18,
+        "tokens_before": 24383,
+        "tokens_after": 19929,
+        "pre_compaction_version": 18,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 19,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0021.json",
+        "frame_idx": 21,
+        "tokens_before": 26912,
+        "tokens_after": 14703,
+        "pre_compaction_version": 21,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 22,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0025.json",
+        "frame_idx": 25,
+        "tokens_before": 25336,
+        "tokens_after": 19059,
+        "pre_compaction_version": 25,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 26,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0028.json",
+        "frame_idx": 28,
+        "tokens_before": 26251,
+        "tokens_after": 17108,
+        "pre_compaction_version": 28,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 29,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0031.json",
+        "frame_idx": 31,
+        "tokens_before": 24322,
+        "tokens_after": 13428,
+        "pre_compaction_version": 31,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 32,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0035.json",
+        "frame_idx": 35,
+        "tokens_before": 23995,
+        "tokens_after": 22419,
+        "pre_compaction_version": 35,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 36,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0037.json",
+        "frame_idx": 37,
+        "tokens_before": 25949,
+        "tokens_after": 20758,
+        "pre_compaction_version": 37,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 38,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0039.json",
+        "frame_idx": 39,
+        "tokens_before": 24234,
+        "tokens_after": 23289,
+        "pre_compaction_version": 39,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 40,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0041.json",
+        "frame_idx": 41,
+        "tokens_before": 26790,
+        "tokens_after": 16513,
+        "pre_compaction_version": 41,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 42,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0045.json",
+        "frame_idx": 45,
+        "tokens_before": 26968,
+        "tokens_after": 20217,
+        "pre_compaction_version": 45,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 46,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0047.json",
+        "frame_idx": 47,
+        "tokens_before": 23741,
+        "tokens_after": 22785,
+        "pre_compaction_version": 47,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 48,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0049.json",
+        "frame_idx": 49,
+        "tokens_before": 26310,
+        "tokens_after": 18896,
+        "pre_compaction_version": 49,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 50,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0052.json",
+        "frame_idx": 52,
+        "tokens_before": 26152,
+        "tokens_after": 20879,
+        "pre_compaction_version": 52,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 53,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0054.json",
+        "frame_idx": 54,
+        "tokens_before": 24419,
+        "tokens_after": 21757,
+        "pre_compaction_version": 54,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 55,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0057.json",
+        "frame_idx": 57,
+        "tokens_before": 26551,
+        "tokens_after": 17327,
+        "pre_compaction_version": 57,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 58,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0060.json",
+        "frame_idx": 60,
+        "tokens_before": 24414,
+        "tokens_after": 22811,
+        "pre_compaction_version": 60,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 61,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0062.json",
+        "frame_idx": 62,
+        "tokens_before": 26342,
+        "tokens_after": 17648,
+        "pre_compaction_version": 62,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 63,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0066.json",
+        "frame_idx": 66,
+        "tokens_before": 25898,
+        "tokens_after": 17898,
+        "pre_compaction_version": 66,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 67,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0069.json",
+        "frame_idx": 69,
+        "tokens_before": 24968,
+        "tokens_after": 21344,
+        "pre_compaction_version": 69,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 70,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0071.json",
+        "frame_idx": 71,
+        "tokens_before": 24917,
+        "tokens_after": 23506,
+        "pre_compaction_version": 71,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 72,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0073.json",
+        "frame_idx": 73,
+        "tokens_before": 27035,
+        "tokens_after": 19866,
+        "pre_compaction_version": 73,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 74,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0076.json",
+        "frame_idx": 76,
+        "tokens_before": 26968,
+        "tokens_after": 18692,
+        "pre_compaction_version": 76,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 77,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0079.json",
+        "frame_idx": 79,
+        "tokens_before": 25814,
+        "tokens_after": 25017,
+        "pre_compaction_version": 79,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 80,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0080.json",
+        "frame_idx": 80,
+        "tokens_before": 25017,
+        "tokens_after": 24813,
+        "pre_compaction_version": 80,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 81,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0083.json",
+        "frame_idx": 83,
+        "tokens_before": 26860,
+        "tokens_after": 19482,
+        "pre_compaction_version": 83,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 84,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0086.json",
+        "frame_idx": 86,
+        "tokens_before": 26889,
+        "tokens_after": 25409,
+        "pre_compaction_version": 86,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 87,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      },
+      {
+        "snapshot": "turn-0087.json",
+        "frame_idx": 87,
+        "tokens_before": 25409,
+        "tokens_after": 24899,
+        "pre_compaction_version": 87,
+        "pre_compaction_wrong_cells": 0,
+        "post_compaction_visible_version": 88,
+        "post_compaction_wrong_cells": 0,
+        "post_compaction_sample_diffs": []
+      }
+    ],
+    "failure_attribution": {
+      "method_intrinsic_missed_versions": 0,
+      "process_protocol_missed_versions": 12,
+      "protocol_missing_ready_reminders": 0,
+      "protocol_non_standalone_explanations": 0,
+      "protocol_early_submit_refusals": 0,
+      "terminated_by": "timeout"
+    },
+    "missed_versions_sample": [
+      {
+        "v": 89,
+        "category": "process",
+        "reason": "version_skipped_or_undisplayed"
+      },
+      {
+        "v": 90,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 91,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 92,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 93,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 94,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 95,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 96,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 97,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 98,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 99,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      },
+      {
+        "v": 100,
+        "category": "process",
+        "reason": "not_delivered_timeout"
+      }
+    ]
+  }
+}

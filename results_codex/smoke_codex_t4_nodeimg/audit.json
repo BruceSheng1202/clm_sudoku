@@ -1,0 +1,77 @@
+{
+  "not_run": [
+    1,
+    2,
+    3
+  ],
+  "after_summary": [],
+  "flags": [
+    "3 op(s) delivered without the echo's output line READY_FOR_NEXT_OP before them (ops [1, 2, 3]): the readiness command may not have run"
+  ],
+  "first_seen": {
+    "3": [
+      "turn-0000.json",
+      "user",
+      0,
+      1
+    ],
+    "2": [
+      "turn-0001.json",
+      "user",
+      1,
+      8
+    ],
+    "1": [
+      "turn-0002.json",
+      "user",
+      2,
+      15
+    ],
+    "0": [
+      "turn-0003.json",
+      "user",
+      3,
+      22
+    ]
+  },
+  "roles": {
+    "user": 4
+  },
+  "user_ops": 4,
+  "order_bad": [],
+  "atif_ops": null,
+  "peak": 22814,
+  "budget": 32768,
+  "reserve": 2048,
+  "n_frames": 4,
+  "op_log": [
+    {
+      "kind": "op",
+      "index": 0,
+      "via": "start",
+      "trigger": "<start>",
+      "turn": 0
+    },
+    {
+      "kind": "op",
+      "index": 1,
+      "via": "ready",
+      "trigger": "cat <<'EOF'\n<<<SKETCHPAD BEGIN>>>\nVERSION: 1\n(1,1,9) (1,2,8) (1,3,.) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,.) (1,9,.) (1, [...] ,5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\n<<<SKETCHPAD END>>>\nEOF\necho READY_FOR_NEXT_OP",
+      "turn": 1
+    },
+    {
+      "kind": "op",
+      "index": 2,
+      "via": "ready",
+      "trigger": "cat <<'EOF'\n<<<SKETCHPAD BEGIN>>>\nVERSION: 2\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,.) (1,9,.) (1, [...] ,5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\n<<<SKETCHPAD END>>>\nEOF\necho READY_FOR_NEXT_OP",
+      "turn": 2
+    },
+    {
+      "kind": "op",
+      "index": 3,
+      "via": "ready",
+      "trigger": "cat <<'EOF'\n<<<SKETCHPAD BEGIN>>>\nVERSION: 3\n(1,1,9) (1,2,8) (1,3,D) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,F) (1,9,.) (1, [...] ,5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\n<<<SKETCHPAD END>>>\nEOF\necho READY_FOR_NEXT_OP",
+      "turn": 3
+    }
+  ]
+}
