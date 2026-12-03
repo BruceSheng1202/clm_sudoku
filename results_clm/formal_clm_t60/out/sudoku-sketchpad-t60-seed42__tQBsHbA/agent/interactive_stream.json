@@ -1,0 +1,436 @@
+{
+  "n_ops_delivered": 60,
+  "n_ops_total": 60,
+  "terminated_by": "stream_exhausted",
+  "n_refusals": 0,
+  "n_explains": 0,
+  "stream": {
+    "count": 60,
+    "sha256": "64adb618af2e14d21a3a6b273e7398677eab1f613478953ec7a5a59e63bef055",
+    "verified": true,
+    "path": "/app/stream/chunks.jsonl",
+    "removed": true
+  },
+  "log": [
+    {
+      "kind": "op",
+      "index": 0,
+      "via": "start",
+      "trigger": "<start>",
+      "turn": 0
+    },
+    {
+      "kind": "op",
+      "index": 1,
+      "via": "ready",
+      "trigger": "cat <<'EOF' && echo READY_FOR_NEXT_OP\n<<<SKETCHPAD BEGIN>>>\nVERSION: 1\n(1,1,9) (1,2,8) (1,3,.) (1,4,G) (1,5,6) (1,6,7) ( [...] (16,7,F) (16,8,2) (16,9,5) (16,10,.) (16,11,.) (16,12,6) (16,13,.) (16,14,.) (16,15,.) (16,16,E)\n<<<SKETCHPAD END>>>\nEOF",
+      "turn": 2
+    },
+    {
+      "kind": "op",
+      "index": 2,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 3
+    },
+    {
+      "kind": "op",
+      "index": 3,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 4
+    },
+    {
+      "kind": "op",
+      "index": 4,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 5
+    },
+    {
+      "kind": "op",
+      "index": 5,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 6
+    },
+    {
+      "kind": "op",
+      "index": 6,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 7
+    },
+    {
+      "kind": "op",
+      "index": 7,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 8
+    },
+    {
+      "kind": "op",
+      "index": 8,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 9
+    },
+    {
+      "kind": "op",
+      "index": 9,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 10
+    },
+    {
+      "kind": "op",
+      "index": 10,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 11
+    },
+    {
+      "kind": "op",
+      "index": 11,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 12
+    },
+    {
+      "kind": "op",
+      "index": 12,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 13
+    },
+    {
+      "kind": "op",
+      "index": 13,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 14
+    },
+    {
+      "kind": "op",
+      "index": 14,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 15
+    },
+    {
+      "kind": "op",
+      "index": 15,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 16
+    },
+    {
+      "kind": "op",
+      "index": 16,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 17
+    },
+    {
+      "kind": "op",
+      "index": 17,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 18
+    },
+    {
+      "kind": "op",
+      "index": 18,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 19
+    },
+    {
+      "kind": "op",
+      "index": 19,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 20
+    },
+    {
+      "kind": "op",
+      "index": 20,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 21
+    },
+    {
+      "kind": "op",
+      "index": 21,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 22
+    },
+    {
+      "kind": "op",
+      "index": 22,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 23
+    },
+    {
+      "kind": "op",
+      "index": 23,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 24
+    },
+    {
+      "kind": "op",
+      "index": 24,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 25
+    },
+    {
+      "kind": "op",
+      "index": 25,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 26
+    },
+    {
+      "kind": "op",
+      "index": 26,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 27
+    },
+    {
+      "kind": "op",
+      "index": 27,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 28
+    },
+    {
+      "kind": "op",
+      "index": 28,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 29
+    },
+    {
+      "kind": "op",
+      "index": 29,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 30
+    },
+    {
+      "kind": "op",
+      "index": 30,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 31
+    },
+    {
+      "kind": "op",
+      "index": 31,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 32
+    },
+    {
+      "kind": "op",
+      "index": 32,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 33
+    },
+    {
+      "kind": "op",
+      "index": 33,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 34
+    },
+    {
+      "kind": "op",
+      "index": 34,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 35
+    },
+    {
+      "kind": "op",
+      "index": 35,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 36
+    },
+    {
+      "kind": "op",
+      "index": 36,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 37
+    },
+    {
+      "kind": "op",
+      "index": 37,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 38
+    },
+    {
+      "kind": "op",
+      "index": 38,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 39
+    },
+    {
+      "kind": "op",
+      "index": 39,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 40
+    },
+    {
+      "kind": "op",
+      "index": 40,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 41
+    },
+    {
+      "kind": "op",
+      "index": 41,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 42
+    },
+    {
+      "kind": "op",
+      "index": 42,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 43
+    },
+    {
+      "kind": "op",
+      "index": 43,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 44
+    },
+    {
+      "kind": "op",
+      "index": 44,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 45
+    },
+    {
+      "kind": "op",
+      "index": 45,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 46
+    },
+    {
+      "kind": "op",
+      "index": 46,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 47
+    },
+    {
+      "kind": "op",
+      "index": 47,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 48
+    },
+    {
+      "kind": "op",
+      "index": 48,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 49
+    },
+    {
+      "kind": "op",
+      "index": 49,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 50
+    },
+    {
+      "kind": "op",
+      "index": 50,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 51
+    },
+    {
+      "kind": "op",
+      "index": 51,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 52
+    },
+    {
+      "kind": "op",
+      "index": 52,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 53
+    },
+    {
+      "kind": "op",
+      "index": 53,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 54
+    },
+    {
+      "kind": "op",
+      "index": 54,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 55
+    },
+    {
+      "kind": "op",
+      "index": 55,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 56
+    },
+    {
+      "kind": "op",
+      "index": 56,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 57
+    },
+    {
+      "kind": "op",
+      "index": 57,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 58
+    },
+    {
+      "kind": "op",
+      "index": 58,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 59
+    },
+    {
+      "kind": "op",
+      "index": 59,
+      "via": "ready",
+      "trigger": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read() [...] RSION: .*$', b).group(0),\n      [len(re.findall(r'\\(\\d+,\\d+,', r)) for r in b.split('\\n') if r.startswith('(')][:16])\nPY",
+      "turn": 60
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "step": 1,
+    "llm_s": 151.2,
+    "bash_s": 0.4,
+    "return_code": 0,
+    "ctx_touched": false,
+    "ctx_synced": false,
+    "cmd": "cat <<'EOF'\n<<<SKETCHPAD BEGIN>>>\nVERSION: 1\n(1,1,9) (1,2,8) (1,3,.) (1,4,G) (1,5,6) (1,6,7) (1,7,C) (1,8,.) (1,9,.) (1,10,5) (1,11,.) (1,12,.) (1,13,.) (1,14,E) (1,15,.) (1,16,4)\n(2,1,.) (2,2,.) (2,3"
+  },
+  {
+    "step": 2,
+    "llm_s": 16.8,
+    "bash_s": 0.4,
+    "return_code": 0,
+    "ctx_touched": true,
+    "ctx_synced": true,
+    "cmd": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read()\ni = [m.start() for m in re.finditer(r'(?m)^<<<SKETCHPAD BEGIN>>>$', t)][-1]\nh, "
+  },
+  {
+    "step": 3,
+    "llm_s": 15.6,
+    "bash_s": 0.4,
+    "return_code": 0,
+    "ctx_touched": true,
+    "ctx_synced": true,
+    "cmd": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read()\ni = [m.start() for m in re.finditer(r'(?m)^<<<SKETCHPAD BEGIN>>>$', t)][-1]\nh, "
+  },
+  {
+    "step": 4,
+    "llm_s": 15.4,
+    "bash_s": 0.4,
+    "return_code": 0,
+    "ctx_touched": true,
+    "ctx_synced": true,
+    "cmd": "python3 - <<'PY' && echo READY_FOR_NEXT_OP\nimport pathlib, re\nf = '/tmp/.live_ctx/LIVE_CTX_MAIN.txt'; t = open(f).read()\ni = [m.start() for m in re.finditer(r'(?m)^<<<SKETCHPAD BEGIN>>>$', t)][-1]\nh, "
+  }
+]

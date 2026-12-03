@@ -1,0 +1,107 @@
+Starting trial: sudoku-sketchpad-t30-seed42__FytRoD7
+Task: sudoku-sketchpad-t30-seed42
+Agent: clm_contextbench:ClmStream
+Environment: modal
+Trials directory: /content/runs/formal_clm_t30/out
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+Trial completed!
+Trial name: sudoku-sketchpad-t30-seed42__FytRoD7
+Task: sudoku-sketchpad-t30-seed42
+Started: 2026-12-02 14:30:35.809354+00:00
+Finished: 2026-12-02 14:41:48.099526+00:00
+Rewards: {'reward': 1.0, 'reward_versioned': 1.0, 'reward_content': 1.0, 
+'reward_cell': 1.0, 'reward_final_em': 1.0, 'reward_final_cell': 1.0, 'matched':
+30.0, 'total': 30.0, 'n_snapshots': 32.0, 'grader_valid': 1.0, 
+'agent_peak_tokens': 12077.0, 'agent_mean_tokens': 11850.9375, 
+'graded_from_code': 3, 'terminated_by_code': 1, 'n_ops_delivered': 30, 
+'n_ops_total': 30, 'n_refusals': 0}

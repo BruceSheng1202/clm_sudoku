@@ -1,0 +1,218 @@
+{
+  "benchmark": "ContextBench",
+  "task_family": "sudoku_sketchpad",
+  "seed": 42,
+  "levels": {
+    "smoke": [
+      "t4"
+    ],
+    "formal": [
+      "t30",
+      "t60",
+      "t100"
+    ]
+  },
+  "repositories": {
+    "context_language_models": {
+      "url": "https://github.com/facebookresearch/context-language-models.git",
+      "commit": "3c89408",
+      "scr_subdir": "suffix_cache_reuse/vllm (or suffix_cache_reuse/sglang)"
+    },
+    "contextbench": {
+      "url": "https://github.com/RulinShao/ContextBench.git",
+      "commit": "d91c442"
+    }
+  },
+  "packages": {
+    "harbor": "0.16.1",
+    "vllm_stock_baseline": "0.34.0",
+    "transformers_stock_baseline": "5.22.2",
+    "torch_stock_baseline": "2.14.0+cu130",
+    "note_for_scr": "Official suffix_cache_reuse/vllm pins vllm==0.19.1 (or set KVREUSE_ALLOW_UNTESTED_VLLM=1 if porting to newer vLLM) and suffix_cache_reuse/sglang targets sglang==0.5.16. Always run SCR ON (KVREUSE_ENABLED=1) vs SCR OFF (KVREUSE_ENABLED=0) on the SAME serving engine version and GPU SKU."
+  },
+  "hardware_baseline": {
+    "gpu": "NVIDIA A100-SXM4-80GB (81920 MiB)",
+    "driver": "580.82.07",
+    "tensor_parallel_size": 1
+  },
+  "model": {
+    "hf_repo": "Qwen/Qwen3.8-27B",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "architecture": "Qwen3_5ForConditionalGeneration (48 GatedDeltaNet linear-attention + 16 full-attention GQA layers)",
+    "dtype": "bfloat16 (51.75 GB)",
+    "served_model_name": "qwen38-27b"
+  },
+  "vllm_serve_args": [
+    "Qwen/Qwen3.8-27B",
+    "--revision",
+    "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "--served-model-name",
+    "qwen38-27b",
+    "--max-model-len",
+    "65536",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser",
+    "qwen3_coder",
+    "--reasoning-parser",
+    "qwen3"
+  ],
+  "clm_agent": {
+    "harbor_agent": "clm_contextbench:ClmStream",
+    "harbor_env": "modal (or docker)",
+    "agent_timeout_sec": 21600.0,
+    "skill_relpath": "clm_exp/skills/clm/sudoku_sketchpad.md",
+    "skill_sha256_prefix16": "378c4e5d928af06f",
+    "paper_kwargs": {
+      "context_budget_tokens": 32768,
+      "context_budget_reserve_tokens": 2048,
+      "max_steps": 100000,
+      "lm_call_cap": 0,
+      "max_tokens": 8192,
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "observation_max_chars": 50000,
+      "nudge_ratios": "",
+      "persistent_nudge_ratio": null,
+      "finalize_nudge_turns": 0,
+      "max_num_retry_on_limit": 0,
+      "allow_edit_growth": "fit",
+      "ctx_hint": "default",
+      "finish_policy": "submit",
+      "enable_thinking": true,
+      "send_chat_template_kwargs": true,
+      "cost_metric": "usd"
+    },
+    "code_fingerprint": {
+      "context_env": "414f8f05b93d",
+      "harness": "5f1a5defc251",
+      "combined": "a0b224bbc615",
+      "package": "2feef816912c"
+    }
+  },
+  "clm_completed_baseline_runs": [
+    {
+      "run_id": "smoke_clm_t4",
+      "level": "t4",
+      "reward": 1.0,
+      "reward_versioned": 1.0,
+      "terminated_by": "stream_exhausted",
+      "ops_delivered": 4,
+      "ops_total": 4,
+      "n_lm_calls": 4,
+      "n_ctx_syncs": 3,
+      "n_ctx_syncs_real": 2,
+      "prompt_tokens_total": 45493,
+      "completion_tokens_total": 5375,
+      "total_tokens": 50868,
+      "peak_context_tokens": 11700,
+      "mean_context_tokens": 10572.7,
+      "agent_wall_sec": 207.09,
+      "llm_sec_total": 199.0,
+      "llm_sec_mean_per_call": 49.75,
+      "llm_sec_median_after_edit": 15.6,
+      "skill_sha16": "378c4e5d928af06f",
+      "instruction_sha16": "eea0eb63d8475b10",
+      "stream_sha256": "ac97f1ee4014a052ee05d2715974e7eade611a2edf3b1e015779cb8af5218fca",
+      "code_fingerprint": {
+        "context_env": "414f8f05b93d",
+        "harness": "5f1a5defc251",
+        "combined": "a0b224bbc615",
+        "package": "2feef816912c"
+      },
+      "n_snapshot_files": 6
+    },
+    {
+      "run_id": "formal_clm_t30",
+      "level": "t30",
+      "reward": 1.0,
+      "reward_versioned": 1.0,
+      "terminated_by": "stream_exhausted",
+      "ops_delivered": 30,
+      "ops_total": 30,
+      "n_lm_calls": 30,
+      "n_ctx_syncs": 29,
+      "n_ctx_syncs_real": 28,
+      "prompt_tokens_total": 401303,
+      "completion_tokens_total": 15332,
+      "total_tokens": 416635,
+      "peak_context_tokens": 12077,
+      "mean_context_tokens": 11850.9,
+      "agent_wall_sec": 646.63,
+      "llm_sec_total": 575.9,
+      "llm_sec_mean_per_call": 19.2,
+      "llm_sec_median_after_edit": 14.0,
+      "skill_sha16": "378c4e5d928af06f",
+      "instruction_sha16": "eea0eb63d8475b10",
+      "stream_sha256": "749131977fe258da42b6fefc85a7820768a9b4ad0a84d0dcd83b85633859d062",
+      "code_fingerprint": {
+        "context_env": "414f8f05b93d",
+        "harness": "5f1a5defc251",
+        "combined": "a0b224bbc615",
+        "package": "2feef816912c"
+      },
+      "n_snapshot_files": 32
+    },
+    {
+      "run_id": "formal_clm_t60",
+      "level": "t60",
+      "reward": 1.0,
+      "reward_versioned": 1.0,
+      "terminated_by": "stream_exhausted",
+      "ops_delivered": 60,
+      "ops_total": 60,
+      "n_lm_calls": 61,
+      "n_ctx_syncs": 59,
+      "n_ctx_syncs_real": 58,
+      "prompt_tokens_total": 1080659,
+      "completion_tokens_total": 32015,
+      "total_tokens": 1112674,
+      "peak_context_tokens": 16936,
+      "mean_context_tokens": 15681.4,
+      "agent_wall_sec": 1340.69,
+      "llm_sec_total": 1209.6,
+      "llm_sec_mean_per_call": 19.83,
+      "llm_sec_median_after_edit": 13.7,
+      "skill_sha16": "378c4e5d928af06f",
+      "instruction_sha16": "eea0eb63d8475b10",
+      "stream_sha256": "64adb618af2e14d21a3a6b273e7398677eab1f613478953ec7a5a59e63bef055",
+      "code_fingerprint": {
+        "context_env": "414f8f05b93d",
+        "harness": "5f1a5defc251",
+        "combined": "a0b224bbc615",
+        "package": "2feef816912c"
+      },
+      "n_snapshot_files": 63
+    },
+    {
+      "run_id": "formal_clm_t100",
+      "level": "t100",
+      "reward": 1.0,
+      "reward_versioned": 1.0,
+      "terminated_by": "stream_exhausted",
+      "ops_delivered": 100,
+      "ops_total": 100,
+      "n_lm_calls": 100,
+      "n_ctx_syncs": 99,
+      "n_ctx_syncs_real": 98,
+      "prompt_tokens_total": 1109266,
+      "completion_tokens_total": 35088,
+      "total_tokens": 1144354,
+      "peak_context_tokens": 9881,
+      "mean_context_tokens": 9808.4,
+      "agent_wall_sec": 1540.26,
+      "llm_sec_total": 1330.8,
+      "llm_sec_mean_per_call": 13.31,
+      "llm_sec_median_after_edit": 12.6,
+      "skill_sha16": "378c4e5d928af06f",
+      "instruction_sha16": "eea0eb63d8475b10",
+      "stream_sha256": "9bd5817069dfeac3f27a66b76e0bd170e1760c03b5bdc00d5c63e3e9a9e4abc9",
+      "code_fingerprint": {
+        "context_env": "414f8f05b93d",
+        "harness": "5f1a5defc251",
+        "combined": "a0b224bbc615",
+        "package": "2feef816912c"
+      },
+      "n_snapshot_files": 102
+    }
+  ]
+}

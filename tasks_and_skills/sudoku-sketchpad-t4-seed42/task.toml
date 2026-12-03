@@ -1,0 +1,43 @@
+[metadata]
+author_name = "contextbench"
+difficulty = "medium"
+category = "context-management"
+tags = ["context-management", "contextbench", "sudoku", "state-update"]
+contextbench_family = "sudoku_sketchpad"
+contextbench_budget_tokens = 32768
+contextbench_reserve_tokens = 2048
+contextbench_pressure = 0.293
+contextbench_feasible = true
+contextbench_regime = "sub-budget"
+contextbench_stream_count = 4
+contextbench_stream_sha256 = "ac97f1ee4014a052ee05d2715974e7eade611a2edf3b1e015779cb8af5218fca"
+instance_approx_actions_tokens = 204
+instance_approx_grid_tokens = 581
+instance_approx_per_action_tokens = 51
+instance_boards = 1
+instance_box = 4
+instance_givens = 90
+instance_n_cells = 256
+instance_n_turns = 4
+instance_seed = 42
+instance_side = 16
+instance_task_family = "sudoku_sketchpad"
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 21600.0
+
+[environment]
+docker_image = "python:3.12-slim"
+workdir = "/app"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+
+[environment.env]
+CONTEXTBENCH_STREAM_COUNT = "4"
+CONTEXTBENCH_STREAM_SHA256 = "ac97f1ee4014a052ee05d2715974e7eade611a2edf3b1e015779cb8af5218fca"
+CONTEXTBENCH_STREAM_PATH = "/app/stream/chunks.jsonl"

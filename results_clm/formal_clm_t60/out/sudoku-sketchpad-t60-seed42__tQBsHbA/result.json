@@ -1,0 +1,135 @@
+{
+    "id": "d54b20ba-a46b-409e-94a5-b77a487abc39",
+    "task_name": "sudoku-sketchpad-t60-seed42",
+    "trial_name": "sudoku-sketchpad-t60-seed42__tQBsHbA",
+    "trial_uri": "file:///content/runs/formal_clm_t60/out/sudoku-sketchpad-t60-seed42__tQBsHbA",
+    "task_id": {
+        "path": "/content/cb_tasks/sudoku-sketchpad-t60-seed42"
+    },
+    "source": null,
+    "task_checksum": "1cb0b0a86c7655ea62a4d87a64a4e5903d9e9c0df55a5a6e39851787b8fa24ac",
+    "config": {
+        "task": {
+            "path": "/content/cb_tasks/sudoku-sketchpad-t60-seed42",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "sudoku-sketchpad-t60-seed42__tQBsHbA",
+        "trials_dir": "/content/runs/formal_clm_t60/out",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "clm_contextbench:ClmStream",
+            "import_path": null,
+            "model_name": "openai/qwen38-27b",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": 21600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8000/v1"
+            },
+            "env": {
+                "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+                "OPENAI_BASE_URL": "http://127.0.0.1:8000/v1"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "modal",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "env": {},
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "env": {},
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": null
+    },
+    "agent_info": {
+        "name": "clm-contextbench",
+        "version": "0.1.0",
+        "model_info": {
+            "name": "qwen38-27b",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1080659,
+        "n_cache_tokens": null,
+        "n_output_tokens": 32015,
+        "cost_usd": 0.0,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0,
+            "reward_versioned": 1.0,
+            "reward_content": 1.0,
+            "reward_cell": 1.0,
+            "reward_final_em": 1.0,
+            "reward_final_cell": 1.0,
+            "matched": 60.0,
+            "total": 60.0,
+            "n_snapshots": 63.0,
+            "grader_valid": 1.0,
+            "agent_peak_tokens": 16936.0,
+            "agent_mean_tokens": 15681.380952380952,
+            "graded_from_code": 3,
+            "terminated_by_code": 1,
+            "n_ops_delivered": 60,
+            "n_ops_total": 60,
+            "n_refusals": 0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-02T14:06:42.262198Z",
+    "finished_at": "2026-12-02T14:29:26.204660Z",
+    "environment_setup": {
+        "started_at": "2026-12-02T14:06:42.287564Z",
+        "finished_at": "2026-12-02T14:06:48.649892Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-02T14:06:48.649962Z",
+        "finished_at": "2026-12-02T14:06:49.527073Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-02T14:06:49.527187Z",
+        "finished_at": "2026-12-02T14:29:10.216258Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-02T14:29:18.919290Z",
+        "finished_at": "2026-12-02T14:29:25.291025Z"
+    },
+    "step_results": null
+}

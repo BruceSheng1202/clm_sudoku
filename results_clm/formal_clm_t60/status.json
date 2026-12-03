@@ -1,0 +1,31 @@
+{
+  "run_id": "formal_clm_t60",
+  "state": "running",
+  "started_at": "2026-12-02 14:06:37",
+  "started_epoch": 1796220397.333709,
+  "agent": "clm_contextbench:ClmStream",
+  "task_dir": "/content/cb_tasks/sudoku-sketchpad-t60-seed42",
+  "cmd": [
+    "/content/venv_harbor/bin/harbor",
+    "trials",
+    "start",
+    "-p",
+    "/content/cb_tasks/sudoku-sketchpad-t60-seed42",
+    "-e",
+    "modal",
+    "-a",
+    "clm_contextbench:ClmStream",
+    "-m",
+    "openai/qwen38-27b",
+    "--agent-kwarg",
+    "api_base=http://127.0.0.1:8000/v1",
+    "--trials-dir",
+    "/content/runs/formal_clm_t60/out",
+    "--agent-timeout",
+    "21600",
+    "--ae",
+    "OPENAI_API_KEY=<REDACTED>",
+    "--ae",
+    "OPENAI_BASE_URL=http://127.0.0.1:8000/v1"
+  ]
+}
