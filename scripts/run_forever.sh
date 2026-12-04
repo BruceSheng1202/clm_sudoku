@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Self-healing launcher for the CLM vs Codex experiment.
 # Start ONCE in a normal macOS Terminal:
-#     zsh /Users/huanxinsheng/context_language_model/scripts/run_forever.sh
+#     zsh scripts/run_forever.sh
 #
 # - If the orchestrator exits with an error, it is restarted automatically (after its own
 #   mandatory Colab teardown), re-reading the latest scripts so code fixes take effect.
@@ -11,7 +11,7 @@
 # - An agent may request a clean restart (e.g. to load a fix) by creating results/control/RESTART;
 #   the orchestrator then shuts down cleanly (teardown) and this loop starts it again.
 
-ROOT=/Users/huanxinsheng/context_language_model
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PY=/opt/anaconda3/bin/python
 CTRL=$ROOT/results/control
 MAX_RESTARTS=${MAX_RESTARTS:-20}

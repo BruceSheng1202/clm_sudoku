@@ -17,7 +17,7 @@ Runs on the local Mac using `colab_cli` Python APIs:
    - Confirms CLM applies live context edits (`[LIVE_CTX_MAIN.txt: edit applied ...]`) and keeps tokens under budget.
    - Confirms Codex triggers summary compaction (`compacted` rollout records / handoff summary).
    - Halts immediately if expected context management fails to trigger at budget pressure.
-6. Downloads every trial bundle to `./results/` AND mirrors to Google Drive (`~/Library/CloudStorage/GoogleDrive-*/...`).
+6. Downloads every trial bundle to `./results/` and optionally mirrors to `$MIRROR_DIR` if configured.
 7. Stops each H100 VM as soon as its own queue finishes, and enforces a guaranteed `finally` teardown verifying
    zero remaining Colab sessions (`list_assignments() == []`).
 """
@@ -100,14 +100,13 @@ from colab_cli.runtime import ColabRuntime
 from colab_cli.state import SessionState
 from colab_cli.utils import get_status_code
 
-WORKSPACE = Path("/Users/huanxinsheng/context_language_model")
+WORKSPACE = Path(__file__).resolve().parent.parent
 REMOTE_WORKER_LOCAL = WORKSPACE / "scripts" / "remote_worker.py"
 RESULTS_DIR = WORKSPACE / "results"
 STATUS_JSON = RESULTS_DIR / "pipeline_status.json"
 PIPELINE_LOG = RESULTS_DIR / "pipeline.log"
 SECRETS_CANDIDATES = [
     WORKSPACE / ".exp_env",
-    Path("/Users/huanxinsheng/.gemini/antigravity/brain/076ee570-2f2e-4652-88ef-45d6f3cc63d4/scratch/.exp_env"),
 ]
 
 MODEL_ID = "Qwen/Qwen3.8-27B"
@@ -138,7 +137,8 @@ def log(msg: str) -> None:
 
 
 def find_local_gdrive_dir() -> Path | None:
-    for root in glob.glob("/Users/huanxinsheng/Library/CloudStorage/GoogleDrive-*"):
+    mirror_root = os.environ.get("MIRROR_DIR", "")
+    for root in ([mirror_root] if mirror_root else []):
         rp = Path(root)
         for sub in ("My Drive", "我的云端硬盘"):
             cand = rp / sub
@@ -737,7 +737,7 @@ def bootstrap_node(
         "hf_token": secrets_map["HF_TOKEN"],
         "modal_token_id": secrets_map["MODAL_TOKEN_ID"],
         "modal_token_secret": secrets_map["MODAL_TOKEN_SECRET"],
-        "modal_profile": secrets_map.get("MODAL_PROFILE", "brucesheng1202"),
+        "modal_profile": secrets_map.get("MODAL_PROFILE", "default"),
         "vllm_api_key": vllm_api_key,
         "model_id": MODEL_ID,
         "model_revision": MODEL_REVISION,

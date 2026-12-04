@@ -19,7 +19,7 @@
 | 时间 (+04:00) | 事件 |
 |---|---|
 | 12-01 22:20 → 12-02 15:31 | Colab CLI 抢 H100 / A100 长时间失败（大量 30s `503`）。 |
-| 15:28–15:35 | 定位根因：Agent 命令运行在 Antigravity 沙箱代理 `127.0.0.1:52881` 后，该代理禁止 WebSocket 升级（`403 WebSocket upgrades are not allowed`），CLI 抢到的机器也无法执行代码。改为**由用户在 macOS 终端运行编排脚本**，Agent 通过结果文件 + Jupyter HTTP 文件接口监控。 |
+| 15:28–15:35 | 定位根因：本地 HTTP 代理禁止 WebSocket 升级（`403 WebSocket upgrades are not allowed`），导致 Jupyter kernel 连接失败。改为直接在本地 macOS 终端运行编排脚本并通过结果文件 + Jupyter HTTP 文件接口监控。 |
 | 15:36:36 | 第 1 次在用户终端启动；15:37 抢到 M1 A100-80GB。 |
 | 15:41:12 | **Bug #1**：`start_bootstrap` RPC 超时重试导致远端起了两个部署进程，并发 `git clone` 同一目录失败；M1 被自动释放。修复：启动部署/启动 trial 幂等化、`git clone` 损坏自愈、部署失败原地重试 3 次。 |
 | 15:43:08 | 第 2 次启动（PID 63825）。 |

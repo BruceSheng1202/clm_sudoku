@@ -73,7 +73,7 @@
 
 ## 3. 失败原因双类统计
 
-按 [实验任务.md](file:///Users/huanxinsheng/context_language_model/实验任务.md) 要求，将失败/异常拆分为**方法本身造成**与**流程/协议问题**两类统计：
+按 [实验任务.md](../实验任务.md) 要求，将失败/异常拆分为**方法本身造成**与**流程/协议问题**两类统计：
 
 | 档位 | 方法 | 未通过版本总数 | (A) 方法本身造成：信息丢失/棋盘写错或 `budget_wall` | (B) 流程/协议问题：超时 / 未送达 | 漏发 READY 提醒次数 (`reminder`) | 非独立 READY 解释次数 (`explain`) | 提前提交拒绝次数 (`refusal`) | 工具/轮次失败次数 (`turn.failed`) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -102,4 +102,4 @@
 ## 5. 算力销毁与数据归档核验
 
 - **Colab 零残留证明**：`results/teardown_verification.json`（`2026-12-03 21:25:57`，`remaining_assignments_count: 0`, `clean: true`）与本机 `/opt/anaconda3/bin/colab sessions`（`No active sessions found on server.`）双重确认无任何残留 GPU 实例。
-- **产物位置**：全部 6 个正式 trial + 3 个冒烟 trial 的完整快照、rollout、审计报告与打包文件均保存在 `/Users/huanxinsheng/context_language_model/results/` 并已同步至 Google Drive `clm_sudoku_contextbench_exp/`。
+- **产物位置**：全部 6 个正式 trial + 3 个冒烟 trial 的完整快照、rollout 与审计报告已整理在本仓库 `results_clm/` 与 `results_codex/` 目录下。

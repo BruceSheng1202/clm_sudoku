@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-WORKSPACE = Path("/Users/huanxinsheng/context_language_model")
+WORKSPACE = Path(__file__).resolve().parent.parent
 CB_ROOT = WORKSPACE / "ContextBench"
 RESULTS_DIR = WORKSPACE / "results"
 sys.path.insert(0, str(CB_ROOT))
