@@ -2,6 +2,7 @@
 
 Complete empirical evaluation, full trial artifacts (`t4 / t30 / t60 / t100`), presentation notebooks (English & Chinese), and **Suffix Cache Reuse (SCR)** replay suite comparing **Context Language Models (`clm_contextbench:ClmStream`)** against **Codex Summary Compaction (`contextbench.harbor.agents:CodexStream` / `CodexStreamModalSync`)** using **`Qwen/Qwen3.8-27B`** on identical **NVIDIA A100-SXM4-80GB** GPUs.
 
+- **Compact Standalone Code Submission (`< 1 MB`, all-English, runs offline)**: [`submission/`](submission/) · [`submission/clm_vs_codex_sudoku_report.ipynb`](submission/clm_vs_codex_sudoku_report.ipynb)
 - **Presentation Notebook (English, executed with interactive tables & figures)**: [`CLM_vs_Codex_Sudoku_Report_EN.ipynb`](CLM_vs_Codex_Sudoku_Report_EN.ipynb)
 - **Presentation Notebook (Chinese, executed)**: [`CLM_vs_Codex_Sudoku_Report.ipynb`](CLM_vs_Codex_Sudoku_Report.ipynb)
 - **Full Technical Report**: [`reports/FINAL_REPORT.md`](reports/FINAL_REPORT.md)
